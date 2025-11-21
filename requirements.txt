@@ -1,0 +1,7 @@
+mcp
+streamlit
+langchain
+langchain-google-genai
+pandas
+python-dotenv
+plotly
